@@ -26,16 +26,6 @@ void CAN_Slave_Init(CAN_HandleTypeDef *hcan)
 void CAN_Filter_Mask_Config(CAN_HandleTypeDef *hcan,  uint32_t Object_Pare,uint32_t ID)
 {
     CAN_FilterTypeDef sFilterConfig;
-    // //不需要遥控帧
-    // if(Object_Pare & 0x01)
-    // {
-    //     return;
-    // }
-    // //不需要扩展帧
-    // if(Object_Pare & 0x02)
-    // {
-    //     return;
-    // }
 
     sFilterConfig.FilterIdHigh = (ID & 0X7FF) << 5;
     // FilterIdLow[1] = 0 -> 只接收标准帧; FilterIdLow[0] = 0 -> 只接收数据帧
