@@ -1,0 +1,15 @@
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+scutslave\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+scutslave\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+scutslave\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+scutslave\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+scutslave\queue.o: ../Core/Inc/FreeRTOSConfig.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+scutslave\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

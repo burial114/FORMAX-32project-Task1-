@@ -1,0 +1,14 @@
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+scutslave\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+scutslave\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+scutslave\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+scutslave\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
