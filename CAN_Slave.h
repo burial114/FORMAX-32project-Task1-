@@ -29,8 +29,6 @@
 #define CAN_REMOTE   (1 << 0)
 
 
-
-
 void CAN_Slave_Init(CAN_HandleTypeDef *hcan);
 void CAN_Slave_Transmit(void);
 void CAN_Slave_Receive(void);
