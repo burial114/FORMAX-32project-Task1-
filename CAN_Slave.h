@@ -40,5 +40,4 @@ HAL_StatusTypeDef CAN_Send(CAN_HandleTypeDef *hcan, uint32_t ID, uint8_t *Data, 
 extern uint8_t CAN_RX_data;
 void CAN_ReceiveData(CAN_HandleTypeDef *hcan);
 
-
 #endif
